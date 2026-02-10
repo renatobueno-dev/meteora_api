@@ -1,0 +1,27 @@
+# Artefatos de build e cache
+__pycache__/
+*.py[cod]
+*.log
+
+# Ambiente virtual (criado dentro da pasta do projeto)
+.venv/
+venv/
+
+# Configuração local
+.env
+.env.*
+
+# Banco de dados e arquivos gerados pelo Django
+db.sqlite3
+*.sqlite3
+
+# Arquivos estáticos e mídia gerada em runtime
+static/
+staticfiles/
+media/
+
+# Sistema operacional
+.DS_Store
+
+# Documentação para fins educacionais 
+doc_educacional.md
